@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://allgoconstructionservicesltd.shop/sitemap.xml
